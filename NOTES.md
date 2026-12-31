@@ -146,3 +146,6 @@
 - Chambre : cadrée sans le haut du rideau, car l'IA mettait 10 œillets au lieu de 8.
 - Références Higgsfield : fenêtre 106d73a0, salon 25e93bec, chambre a50e3da0 (recadrée et retouchée), œillets b2a2e101, main 057edec8, tissu 570c484e.
 - Ensuite : même style pour les 7 autres couleurs, puis options Couleur x Taille (24 variantes vidaXL, relevées, toutes en stock).
+- Retour sur la 2e série : l'ourlet doit s'arrêter un peu au-dessus du sol (jamais de tissu étalé par terre) et pas de reflet brillant sur le bord du rideau côté fenêtre. Le reste est validé (« très bien »).
+- Corrigé sur fenêtre (base 7f99589a), salon (190fd5d6) et chambre (03b83e68) ; reflets adoucis par retouche locale. À appliquer aussi aux autres couleurs.
+- Ces 3 photos sont retouchées hors Higgsfield : remettre la mention « image générée par IA » dans le fichier avant l'envoi vers Shopify (demandé par Google Merchant).
