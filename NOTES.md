@@ -137,3 +137,4 @@
 - 31/12/2026 : deux autres produits dans la boutique, pas à moi, ne pas toucher : « Rideaux thermiques luxe velours » (actif, 159,90 €) et un occultant noir 140x245 importé par OneClickBrand (brouillon).
 - Page produit du thème (templates/product.json) : Lorem ipsum, faux avis John Doe, questions en double, horaires inventés. L'apprenant S'EN OCCUPE : ne pas y toucher sans accord.
 - Prévisualiser un produit brouillon dans fullstack-2-3 : le bouton « Aperçu » du produit ouvre toujours Horizon (testé). Lien qui marche : admin.shopify.com/store/xubzwx-7u/themes/216888377734/editor?previewPath=%2Fproducts%2F<handle>. Ne pas décrire l'interface Shopify de mémoire.
+- 31/12/2026 : rideau noir passé en ACTIF à leur demande, sur le canal Boutique en ligne seulement (pas Shop ni Point de vente). Boutique encore protégée par mot de passe. Prix 119,90 € toujours provisoire : à valider avant d'enlever le mot de passe.
