@@ -138,3 +138,11 @@
 - Page produit du thème (templates/product.json) : Lorem ipsum, faux avis John Doe, questions en double, horaires inventés. L'apprenant S'EN OCCUPE : ne pas y toucher sans accord.
 - Prévisualiser un produit brouillon dans fullstack-2-3 : le bouton « Aperçu » du produit ouvre toujours Horizon (testé). Lien qui marche : admin.shopify.com/store/xubzwx-7u/themes/216888377734/editor?previewPath=%2Fproducts%2F<handle>. Ne pas décrire l'interface Shopify de mémoire.
 - 31/12/2026 : rideau noir passé en ACTIF à leur demande, sur le canal Boutique en ligne seulement (pas Shop ni Point de vente). Boutique encore protégée par mot de passe. Prix 119,90 € toujours provisoire : à valider avant d'enlever le mot de passe.
+
+### 31/12/2026 : rideau noir, 2e série de photos (à valider)
+- Demande : rideau plus souple et charmant, ambiance chaude et luxueuse, pas de « blanc hôpital », comme si le rideau réchauffait la pièce.
+- 6 photos dans `boutique/photos/rideau-noir-v2-chaud/`. Pas encore mises dans Shopify : validation attendue.
+- Recette : plis souples et irréguliers, murs sable/caramel, noyer, laiton, laine bouclée, lumière dorée de fin d'après-midi. Tissu toujours opaque, noir neutre, 8 œillets par rideau, aucun liseré.
+- Chambre : cadrée sans le haut du rideau, car l'IA mettait 10 œillets au lieu de 8.
+- Références Higgsfield : fenêtre 106d73a0, salon 25e93bec, chambre a50e3da0 (recadrée et retouchée), œillets b2a2e101, main 057edec8, tissu 570c484e.
+- Ensuite : même style pour les 7 autres couleurs, puis options Couleur x Taille (24 variantes vidaXL, relevées, toutes en stock).
