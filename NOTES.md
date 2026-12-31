@@ -150,3 +150,12 @@
 - Corrigé sur fenêtre (base 7f99589a), salon (190fd5d6) et chambre (03b83e68) ; reflets adoucis par retouche locale. À appliquer aussi aux autres couleurs.
 - Mises sur la fiche Shopify du rideau noir le 31/12/2026 (6 photos, avec la mention « image générée par IA » dans chaque fichier, demandée par Google Merchant). Les 6 anciennes sont détachées de la fiche mais gardées dans Contenu > Fichiers.
 - Couleurs et tailles : pas encore ajoutées, attente du feu vert après visite de la page.
+
+### 31/12/2026 : rideau noir, 3e série (beige pierre), EN LIGNE sur la fiche
+- Retour sur la 2e série vue sur le site : « beaucoup trop orange, trop provincial ». Erreur à ne pas refaire : murs caramel et lumière dorée.
+- Cible mesurée sur les photos du site (Lab) : teinte 78-80, saturation 11-14, clarté 58-72. `cale.py` recale une photo sur cette cible sans toucher au tissu noir.
+- Mots de décor : murs beige pierre / grège, parquet chêne naturel peu coloré, laine bouclée ivoire, plaid taupe, noyer, laiton discret, lumière du jour douce. Jamais orange, caramel ni jaune.
+- Modèle Higgsfield : l'utilisateur laisse le choix libre, priorité à la qualité. Comparés sur 2 photos : Nano Banana 3, FLUX 3.1, GPT Image 2.6. Gardé : `gpt_image_2_6`, quality high, resolution 4k (3,25 crédits, environ 1 min) : trame du lin visible, noir neutre, ourlet propre.
+- Références (jobs) : fenêtre 3c94117b, salon 070f3175, chambre 1a5d99ef, œillets 1d9cc79f, main 57a5458f, tissu 0f2a7170. La fenêtre 3c94117b sert de modèle de décor pour les 7 autres couleurs.
+- Photos dans `boutique/photos/rideau-noir-v3-beige/`. Les séries 1 et 2 sont détachées de la fiche, gardées dans Contenu > Fichiers.
+- Couleurs et tailles : toujours en attente du feu vert.
