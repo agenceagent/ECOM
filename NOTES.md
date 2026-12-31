@@ -159,3 +159,13 @@
 - Références (jobs) : fenêtre 3c94117b, salon 070f3175, chambre 1a5d99ef, œillets 1d9cc79f, main 57a5458f, tissu 0f2a7170. La fenêtre 3c94117b sert de modèle de décor pour les 7 autres couleurs.
 - Photos dans `boutique/photos/rideau-noir-v3-beige/`. Les séries 1 et 2 sont détachées de la fiche, gardées dans Contenu > Fichiers.
 - Couleurs et tailles : toujours en attente du feu vert.
+
+### 31/12/2026 : 8 couleurs x 3 tailles EN LIGNE sur la fiche (feu vert donné : « Lance les 7 couleurs »)
+- Produit 16872414413190 : nouveau titre « Rideaux occultants aspect lin à œillets, lot de 2 », nouveau lien /products/rideaux-occultants-aspect-lin (l'ancien redirige). Description, SEO et étiquettes rendus valables pour toutes les couleurs.
+- 24 variantes relues une par une : références vidaXL, photo par couleur, 119,90 € partout (PROVISOIRE), stock non suivi.
+- Précisé dans la description : anthracite presque noir, taupe = brun foncé, beige = dos gris (d'après vidaXL).
+- Photos : gpt_image_2_6 (high, 4k), use_case edit, départ = photo fenêtre du noir + 2 vraies photos vidaXL de la couleur. Même pièce, même cadrage. Teintes mesurées et comparées aux échantillons vidaXL. `harmo.py` aligne le décor sans toucher au tissu. Copies dans `boutique/photos/rideau-couleurs/`.
+- Jobs : anthracite 83e252d5, gris f092bab1, bleu ce866f58, vert f6edfea0, jaune c4bb6fdf, taupe b25154b3, beige a58dbe88.
+- Les photos salon, chambre, œillets, main et tissu n'existent qu'en noir.
+- À faire avant d'ouvrir : valider les prix, codes EAN + marque pour Google Merchant (EAN relevés : 8720286019788 pour 321152, etc.), page modèle (Lorem ipsum, faux avis) gérée par l'utilisateur.
+- Lien de prévisualisation : admin.shopify.com/store/xubzwx-7u/themes/216888377734/editor?previewPath=%2Fproducts%2Frideaux-occultants-aspect-lin
