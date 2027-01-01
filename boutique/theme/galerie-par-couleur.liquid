@@ -1,0 +1,34 @@
+{%- comment -%}
+  Ajout dans blocks/_product-media-gallery.liquid (thème FullStack 2.3), à la fin du premier bloc {%- liquid ... -%}.
+  Pour revenir en arrière : décocher le réglage dans l'éditeur, ou retirer ce passage et le réglage du schéma.
+  Réglage ajouté au schéma, après "hide_variants" :
+  { "type": "checkbox", "id": "only_selected_variant_photos", "label": "Photos de la couleur choisie uniquement", "default": true }
+{%- endcomment -%}
+{%- liquid
+  if block.settings.only_selected_variant_photos and selected_variant_media
+    assign variant_media_ids = product.variants | map: 'featured_media' | map: 'id' | uniq
+
+    if variant_media_ids.size > 1
+      assign group_media = '' | split: ','
+      assign common_media = '' | split: ','
+      assign current_group = 'common'
+
+      for media in product.media
+        if media.id == selected_variant_media.id
+          assign current_group = 'selected'
+        elsif variant_media_ids contains media.id
+          assign current_group = 'other'
+        endif
+
+        assign found_media = product.media | where: 'id', media.id
+        if current_group == 'selected'
+          assign group_media = group_media | concat: found_media
+        elsif current_group == 'common'
+          assign common_media = common_media | concat: found_media
+        endif
+      endfor
+
+      assign sorted_media = group_media | concat: common_media
+    endif
+  endif
+-%}

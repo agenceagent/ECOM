@@ -166,6 +166,15 @@
 - Précisé dans la description : anthracite presque noir, taupe = brun foncé, beige = dos gris (d'après vidaXL).
 - Photos : gpt_image_2_6 (high, 4k), use_case edit, départ = photo fenêtre du noir + 2 vraies photos vidaXL de la couleur. Même pièce, même cadrage. Teintes mesurées et comparées aux échantillons vidaXL. `harmo.py` aligne le décor sans toucher au tissu. Copies dans `boutique/photos/rideau-couleurs/`.
 - Jobs : anthracite 83e252d5, gris f092bab1, bleu ce866f58, vert f6edfea0, jaune c4bb6fdf, taupe b25154b3, beige a58dbe88.
-- Les photos salon, chambre, œillets, main et tissu n'existent qu'en noir.
+- Salon et tissu : faits dans les 8 couleurs (voir plus bas). Chambre, œillets et main : en noir seulement.
 - À faire avant d'ouvrir : valider les prix, codes EAN + marque pour Google Merchant (EAN relevés : 8720286019788 pour 321152, etc.), page modèle (Lorem ipsum, faux avis) gérée par l'utilisateur.
 - Lien de prévisualisation : admin.shopify.com/store/xubzwx-7u/themes/216888377734/editor?previewPath=%2Fproducts%2Frideaux-occultants-aspect-lin
+
+### 01/01/2027 : 14 photos de plus (salon + tissu pour les 7 couleurs), EN LIGNE (feu vert : « Fais les 14 photos »)
+- gpt_image_2_6 (high, 4k), edit de la photo noire salon / tissu + 2 vraies photos vidaXL de la couleur. 45,5 crédits, solde après : 996,25.
+- `harmo14.py` aligne le décor des salons sur le noir (écart ~1 Lab) sans toucher au tissu. Copies : `boutique/photos/rideau-couleurs/salon-*.jpg` et `tissu-*.jpg`.
+- Jobs salon : anthracite 0b4c63fc, gris 790ba0da, bleu 5f2b16f1, vert f136845b, jaune 446925b4, taupe e0528113, beige b53713e9.
+- Jobs tissu : anthracite 52cf993a, gris 60c04391, bleu 6090df9a, vert a87f380c, jaune 30fbe599, taupe 76ec1459, beige fb74ecba.
+- Fiche : 27 photos, rangées par couleur (fenêtre, salon, tissu). L'ORDRE COMPTE, voir ci-dessous.
+- Thème brouillon fullstack-2-3, fichier `blocks/_product-media-gallery.liquid` : nouveau réglage « Photos de la couleur choisie uniquement » (coché par défaut, décochable dans l'éditeur). La galerie montre la photo liée à la couleur + celles qui la suivent, jusqu'à la photo de la couleur suivante. Les photos placées tout au début (avant la 1re couleur) sont communes à toutes. Sans effet sur un produit sans photo de variante.
+- À refaire si le thème est remplacé par une nouvelle version (modification de code). Copie de la modification : `boutique/theme/galerie-par-couleur.liquid`.
