@@ -167,7 +167,7 @@
 - Photos : gpt_image_2_6 (high, 4k), use_case edit, départ = photo fenêtre du noir + 2 vraies photos vidaXL de la couleur. Même pièce, même cadrage. Teintes mesurées et comparées aux échantillons vidaXL. `harmo.py` aligne le décor sans toucher au tissu. Copies dans `boutique/photos/rideau-couleurs/`.
 - Jobs : anthracite 83e252d5, gris f092bab1, bleu ce866f58, vert f6edfea0, jaune c4bb6fdf, taupe b25154b3, beige a58dbe88.
 - Salon et tissu : faits dans les 8 couleurs (voir plus bas). Chambre, œillets et main : en noir seulement.
-- À faire avant d'ouvrir : valider les prix, codes EAN + marque pour Google Merchant (EAN relevés : 8720286019788 pour 321152, etc.), page modèle (Lorem ipsum, faux avis) gérée par l'utilisateur.
+- À faire avant d'ouvrir : valider les prix, page modèle (Lorem ipsum, faux avis) gérée par l'utilisateur.
 - Lien de prévisualisation : admin.shopify.com/store/xubzwx-7u/themes/216888377734/editor?previewPath=%2Fproducts%2Frideaux-occultants-aspect-lin
 
 ### 01/01/2027 : 14 photos de plus (salon + tissu pour les 7 couleurs), EN LIGNE (feu vert : « Fais les 14 photos »)
@@ -178,3 +178,4 @@
 - Fiche : 27 photos, rangées par couleur (fenêtre, salon, tissu). L'ORDRE COMPTE, voir ci-dessous.
 - Thème brouillon fullstack-2-3, fichier `blocks/_product-media-gallery.liquid` : nouveau réglage « Photos de la couleur choisie uniquement » (coché par défaut, décochable dans l'éditeur). La galerie montre la photo liée à la couleur + celles qui la suivent, jusqu'à la photo de la couleur suivante. Les photos placées tout au début (avant la 1re couleur) sont communes à toutes. Sans effet sur un produit sans photo de variante.
 - À refaire si le thème est remplacé par une nouvelle version (modification de code). Copie de la modification : `boutique/theme/galerie-par-couleur.liquid`.
+- Décision du 01/01/2027 : PAS de codes-barres (EAN) sur les variantes, le coach n'en parle pas. Rien n'a été ajouté dans Shopify. Ne pas reproposer. Ne jamais déclarer à Google que le produit n'a pas de code-barres (c'est faux).
